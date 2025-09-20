@@ -3,147 +3,200 @@
     font-weight: 500;
     font-style: normal;
 }
+
 body {
-    margin: 50px;
+    margin: 20px;
     background-color: rgb(155, 85, 173);
+    padding: 0;
 }
 
 .main-box {
     border: 2px solid white;
     padding: 30px;
-    margin-left: 300px;
-    width: 60%;
-    height: 400px;
-    align-items: center;
+    margin: 0 auto;
+    max-width: 800px;
+    width: 90%;
+    min-height: 400px;
     background-color: white;
     border-radius: 20px;
+    box-sizing: border-box;
 }
+
 .main-box2 {
     border: 2px solid white;
     padding: 30px;
-    margin-left: 300px;
-    width: 60%;
-    height: 800px;
-    align-items: center;
+    margin: 20px auto 0;
+    max-width: 800px;
+    width: 90%;
+    min-height: 800px;
     background-color: white;
     border-radius: 20px;
+    box-sizing: border-box;
 }
-.main-box h2 {
-    font-family: "Libertinus Keyboard", system-ui;
-    text-align: center;
-    font-size: 30px;
-    font-weight: 700;
-}
+
+.main-box h2,
 .main-box2 h2 {
     font-family: "Libertinus Keyboard", system-ui;
     text-align: center;
-    font-size: 30px;
+    font-size: clamp(20px, 4vw, 30px);
     font-weight: 700;
+    margin-bottom: 20px;
 }
 
-.main-box p {
-    font-family: "Libertinus Keyboard", system-ui;
-    font-size: 15px;
-    font-weight: 500;
-    margin-left: 300px;
-}
+.main-box p,
 .main-box2 p {
     font-family: "Libertinus Keyboard", system-ui;
-    font-size: 15px;
+    font-size: clamp(14px, 2.5vw, 15px);
     font-weight: 500;
-    margin-left: 300px;
+    margin: 0 auto 15px;
+    max-width: 500px;
+    text-align: center;
 }
 
-
-.main-box input {
-    width: 500px;
-    height: 30px;
-    border-radius: 5px;
-    margin-bottom: 20px;
-    margin-left: 300px;
-}
+.main-box input,
 .main-box2 input {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
     height: 30px;
     border-radius: 5px;
-    margin-bottom: 20px;
-    margin-left: 300px;
+    margin: 0 auto 20px;
+    display: block;
+    padding: 0 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
 }
 
-.main-box input:hover {
-    box-shadow: 2px 2px gray;
-    border: 2px solid black;
-}
+.main-box input:hover,
 .main-box2 input:hover {
     box-shadow: 2px 2px gray;
     border: 2px solid black;
 }
-.link-btn {
-    padding: 10px;
+
+.link-btn,
+.link-btn2,
+.btn {
+    padding: 10px 20px;
     box-shadow: 2px 2px gray;
     text-align: center;
-    margin-left: 300px;
+    margin: 10px auto;
+    display: block;
+    max-width: 200px;
+    width: fit-content;
     background-color: rgba(155, 85, 173, 0.856);
     color: white;
     font-weight: 500;
     border-radius: 10px;
-}
-.link-btn a:hover {
-    color: rgba(155, 85, 173, 0.856);
-    font-weight: 500;
-}
-.link-btn a {
-    color: white;
-    font-weight: 500;
-}
-.link-btn:hover {
-    box-shadow: 5px 5px gray;
-    background-color: white;
-    color: rgba(155, 85, 173, 0.856);
-    font-weight: 500;
-}
-.link-btn2 {
-    padding: 10px;
-    box-shadow: 2px 2px gray;
-    text-align: center;
-    margin-left: 200px;
-    background-color: rgba(155, 85, 173, 0.856);
-    color: white;
-    font-weight: 500;
-    border-radius: 10px;
-}
-.link-btn2 a:hover {
-    color: rgba(155, 85, 173, 0.856);
-    font-weight: 500;
-}
-.link-btn2 a {
-    color: white;
-    font-weight: 500;
-}
-.link-btn2:hover {
-    box-shadow: 5px 5px gray;
-    background-color: white;
-    color: rgba(155, 85, 173, 0.856);
-    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
 }
 
 .btn {
-    padding-bottom: 10px;
-    padding-top: 10px;
-    padding-left: 30px;
-    padding-right: 30px;
-    box-shadow: 2px 2px gray;
-    text-align: center;
-    margin-left: 300px;
-    background-color: rgba(155, 85, 173, 0.856);
-    color: white;
-    font-weight: 500;
-    border-radius: 10px;
+    padding: 10px 30px;
 }
 
+.link-btn a,
+.link-btn2 a {
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.link-btn:hover,
+.link-btn2:hover,
 .btn:hover {
     box-shadow: 5px 5px gray;
     background-color: white;
     color: rgba(155, 85, 173, 0.856);
     font-weight: 500;
+}
+
+.link-btn a:hover,
+.link-btn2 a:hover {
+    color: rgba(155, 85, 173, 0.856);
+    font-weight: 500;
+}
+
+/* Tablet styles */
+@media (max-width: 768px) {
+    body {
+        margin: 15px;
+    }
+    
+    .main-box,
+    .main-box2 {
+        width: 95%;
+        padding: 20px;
+    }
+    
+    .main-box p,
+    .main-box2 p {
+        max-width: 100%;
+    }
+    
+    .main-box input,
+    .main-box2 input {
+        max-width: 100%;
+    }
+}
+
+/* Mobile styles */
+@media (max-width: 480px) {
+    body {
+        margin: 10px;
+    }
+    
+    .main-box,
+    .main-box2 {
+        width: 98%;
+        padding: 15px;
+        margin: 10px auto;
+    }
+    
+    .main-box h2,
+    .main-box2 h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    
+    .main-box p,
+    .main-box2 p {
+        font-size: 14px;
+        text-align: left;
+        margin-bottom: 10px;
+    }
+    
+    .main-box input,
+    .main-box2 input {
+        height: 35px;
+        margin-bottom: 15px;
+    }
+    
+    .link-btn,
+    .link-btn2,
+    .btn {
+        max-width: 100%;
+        width: 100%;
+        margin: 10px 0;
+        padding: 12px;
+    }
+}
+
+/* Extra small mobile */
+@media (max-width: 320px) {
+    .main-box,
+    .main-box2 {
+        padding: 10px;
+        border-radius: 15px;
+    }
+    
+    .main-box h2,
+    .main-box2 h2 {
+        font-size: 18px;
+    }
+    
+    .main-box p,
+    .main-box2 p {
+        font-size: 13px;
+    }
 }
